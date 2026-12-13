@@ -4,7 +4,7 @@ A React 19 portfolio built with Vite and React Bootstrap.
 
 ## Requirements
 
-- Node.js 26.x LTS, version 26.15.0 or newer
+- Node.js 26.x LTS, version 26.13.1 or newer
 - npm 11 or newer
 
 The repository includes `.nvmrc`, while `.npmrc` makes npm reject unsupported Node versions. With nvm installed, run:
