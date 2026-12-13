@@ -1,4 +1,4 @@
-import React, { Component } from 'react'
+import { Component } from 'react'
 import { Col, Row } from 'react-bootstrap'
 
 export class Experience extends Component {
