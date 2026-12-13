@@ -11,8 +11,25 @@ const ProjectCard = ({ project }) => {
           {project.description}
         </Card.Text>
         <div className="text-center">
-          <Button onClick={() => window.open(`${project.repoUrl}`)} variant="success" className="me-4">Github Repo</Button>
-          <Button onClick={() => window.open(`${project.videoUrl}`)} variant="success">Demo Video</Button>
+          <Button
+            as="a"
+            href={project.repoUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            variant="success"
+            className="me-4"
+          >
+            GitHub Repo
+          </Button>
+          <Button
+            as="a"
+            href={project.videoUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            variant="success"
+          >
+            Demo Video
+          </Button>
         </div>
       </Card.Body>
     </Card>

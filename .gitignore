@@ -9,7 +9,10 @@
 /coverage
 
 # production
-/build
+/dist
+
+# local security reports
+/CRYPTO_AUDIT.md
 
 # misc
 .env
